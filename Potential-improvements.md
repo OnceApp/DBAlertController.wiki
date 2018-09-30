@@ -1,0 +1,2 @@
+- Add alternative to [UIAlertController.Style](https://developer.apple.com/documentation/uikit/uialertcontroller/style) like toasts (Android style)
+- Add a way to avoid duplicate presentation. Once an alert presented, to present the same one should not do anything
